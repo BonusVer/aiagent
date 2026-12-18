@@ -17,6 +17,6 @@ public class DemoRunner implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        System.out.println(agent.run("Расскажи про лето, как бы это сделал Булгаков"));
+        System.out.println(agent.run("Расскажи про себя в одном предложении"));
     }
 }
