@@ -56,6 +56,15 @@
             <artifactId>assertj-core</artifactId>
             <scope>test</scope>
         </dependency>
+
+        <dependency>
+            <groupId>io.netty</groupId>
+            <artifactId>netty-resolver-dns-native-macos</artifactId>
+            <version>4.2.15.Final</version>
+            <classifier>osx-aarch_64</classifier>
+            <scope>runtime</scope>
+        </dependency>
+
     </dependencies>
 
     <build>
@@ -99,6 +108,7 @@
 
                 <configuration>
                     <excludedGroups>${excluded.groups}</excludedGroups>
+                    <!--suppress UnresolvedMavenProperty -->
                     <argLine>-javaagent:${org.mockito:mockito-core:jar} -Xshare:off -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8</argLine>
                 </configuration>
             </plugin>
